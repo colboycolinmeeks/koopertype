@@ -1,0 +1,2 @@
+{"name":"KooperType","version":1.50,"big":12345678901234567890,
+"tags":["a","b \"quoted\""],"nested":{"ok":true,"none":null,"empty":{},"list":[]}}
