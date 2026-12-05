@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea, such as a file type you'd like formatted
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the task or problem, not just the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could KooperType help?
+      description: Keys, switches or file types you have in mind.
+  - type: textarea
+    id: example
+    attributes:
+      label: An example file
+      description: For a file type, a small sample of what it looks like.

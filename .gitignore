@@ -1,0 +1,18 @@
+# Build output (make build / make release / make package / make cover)
+/bin/
+/dist/
+coverage.out
+coverage.html
+
+# Binaries built outside the Makefile (go build ./cmd/kt, other tools)
+/kt
+/kt.exe
+/kgs
+/kgs.exe
+
+# Editor and OS files
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
