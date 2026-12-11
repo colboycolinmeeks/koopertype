@@ -1,0 +1,5 @@
+# Build output
+/bin/kt
+
+# macOS
+.DS_Store
